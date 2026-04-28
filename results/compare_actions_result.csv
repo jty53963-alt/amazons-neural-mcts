@@ -1,0 +1,21 @@
+﻿case,heuristic_action,heuristic_time,neural_action,neural_time,fusion_action,fusion_time,heuristic_vs_neural_same,heuristic_vs_fusion_same,neural_vs_fusion_same
+1,5 0 5 5 2 5,2.4484,5 0 5 4 2 4,2.4642,0 2 2 4 4 6,2.4723,False,False,False
+2,0 2 3 5 1 5,2.492,2 0 2 5 1 6,2.4829,0 2 2 4 4 6,2.4561,False,False,False
+3,2 0 2 5 6 5,2.4704,5 0 5 5 0 0,2.4632,7 2 5 4 3 6,2.4692,False,False,False
+4,2 0 2 5 6 5,2.455,5 0 5 6 1 6,2.4437,5 0 5 5 3 5,2.5075,False,False,False
+5,5 0 5 5 2 5,2.4486,2 0 2 6 6 6,2.446,0 2 2 4 2 6,2.4433,False,False,False
+6,0 2 2 4 4 6,2.4791,2 0 2 5 6 5,2.4313,2 0 2 6 5 6,2.4353,False,False,False
+7,0 2 4 6 1 6,2.4622,0 2 2 4 4 6,2.4528,2 0 2 6 4 6,2.4424,False,False,False
+8,7 2 5 4 5 6,2.5037,0 2 3 5 1 5,2.4297,2 0 2 6 4 6,2.4521,False,False,False
+9,5 0 5 5 0 0,2.4448,2 0 2 6 4 6,2.4283,2 0 2 6 5 6,2.4561,False,False,False
+10,0 2 2 4 6 4,2.4555,0 2 3 5 1 5,2.4817,2 0 2 5 6 5,2.4183,False,False,False
+11,0 2 2 4 6 4,2.4389,0 2 4 6 2 6,2.4411,2 0 2 5 3 6,2.4674,False,False,False
+12,2 0 2 5 6 5,2.4779,2 0 2 5 5 5,2.4392,2 0 2 6 6 6,2.472,False,False,False
+13,0 2 4 6 1 6,2.4645,2 0 2 4 6 4,2.4815,0 2 2 4 4 6,2.466,False,False,False
+14,0 2 3 5 2 6,2.4836,2 0 2 5 1 6,2.464,2 0 2 6 4 6,2.4789,False,False,False
+15,0 2 2 4 4 6,2.4858,7 2 3 6 5 4,2.4697,2 0 2 5 1 6,2.4533,False,False,False
+16,0 2 2 4 0 6,2.4667,2 0 2 5 6 5,2.4428,2 0 2 5 1 4,2.4493,False,False,False
+17,7 2 3 6 7 6,2.4535,2 0 2 5 6 5,2.4895,2 0 2 5 6 5,2.445,False,False,True
+18,2 0 2 5 5 5,2.4129,2 0 2 6 4 6,2.4588,0 2 2 4 4 6,2.4899,False,False,False
+19,0 2 3 5 3 6,2.4,0 2 3 5 1 7,2.5007,2 0 2 5 4 7,2.5273,False,False,False
+20,2 0 2 5 2 6,2.4926,2 0 2 5 6 5,2.5226,7 2 5 4 5 6,2.5138,False,False,False

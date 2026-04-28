@@ -1,0 +1,24 @@
+# build outputs
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE files
+.idea/
+.vs/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# logs and temporary outputs
+*.log
+selfplay_log*.txt
+compare_actions_result_temp.csv
+amazons_features_temp.csv
+
+# system files
+.DS_Store
+Thumbs.db
